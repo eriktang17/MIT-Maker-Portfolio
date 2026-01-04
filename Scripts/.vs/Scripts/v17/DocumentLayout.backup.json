@@ -1,0 +1,374 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\enemy\\Moss Knight\\MossKnightAI.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:enemy\\Moss Knight\\MossKnightAI.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\SpearProjectile.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SpearProjectile.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\Gate.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Gate.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\UI\\DialogueUI.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:UI\\DialogueUI.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\UI\\AbilityPopUpUI.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:UI\\AbilityPopUpUI.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\Player\\PlayerHealth.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Player\\PlayerHealth.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\Player\\movement.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Player\\movement.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\Player\\attack.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Player\\attack.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\Game Management\\SessionInit.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Game Management\\SessionInit.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\Game Management\\SaveSystem.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Game Management\\SaveSystem.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\Game Management\\SaveData.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Game Management\\SaveData.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\Game Management\\PlayerSpawner.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Game Management\\PlayerSpawner.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\Game Management\\PersistentCanvas.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Game Management\\PersistentCanvas.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\Game Management\\IDamageable.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Game Management\\IDamageable.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\Game Management\\GameManager.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Game Management\\GameManager.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\enemy\\MossFlyAI.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:enemy\\MossFlyAI.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\enemy\\MossCrawlerAI.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:enemy\\MossCrawlerAI.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\enemy\\EnemyKnockback.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:enemy\\EnemyKnockback.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\enemy\\Enemy.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:enemy\\Enemy.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\enemy\\AutoSetPlayerTarget.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:enemy\\AutoSetPlayerTarget.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\Camera\\ParallaxLayer.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Camera\\ParallaxLayer.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crypt\\My project\\Assets\\Scripts\\Camera\\CameraFollow.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Camera\\CameraFollow.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MossKnightAI.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\enemy\\Moss Knight\\MossKnightAI.cs",
+              "RelativeDocumentMoniker": "enemy\\Moss Knight\\MossKnightAI.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\enemy\\Moss Knight\\MossKnightAI.cs",
+              "RelativeToolTip": "enemy\\Moss Knight\\MossKnightAI.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T03:32:48.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "movement.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Player\\movement.cs",
+              "RelativeDocumentMoniker": "Player\\movement.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Player\\movement.cs",
+              "RelativeToolTip": "Player\\movement.cs",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:45:19.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SessionInit.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Game Management\\SessionInit.cs",
+              "RelativeDocumentMoniker": "Game Management\\SessionInit.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Game Management\\SessionInit.cs",
+              "RelativeToolTip": "Game Management\\SessionInit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:44:54.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SaveSystem.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Game Management\\SaveSystem.cs",
+              "RelativeDocumentMoniker": "Game Management\\SaveSystem.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Game Management\\SaveSystem.cs",
+              "RelativeToolTip": "Game Management\\SaveSystem.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:44:46.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SaveData.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Game Management\\SaveData.cs",
+              "RelativeDocumentMoniker": "Game Management\\SaveData.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Game Management\\SaveData.cs",
+              "RelativeToolTip": "Game Management\\SaveData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:44:39.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PersistentCanvas.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Game Management\\PersistentCanvas.cs",
+              "RelativeDocumentMoniker": "Game Management\\PersistentCanvas.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Game Management\\PersistentCanvas.cs",
+              "RelativeToolTip": "Game Management\\PersistentCanvas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:44:26.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IDamageable.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Game Management\\IDamageable.cs",
+              "RelativeDocumentMoniker": "Game Management\\IDamageable.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Game Management\\IDamageable.cs",
+              "RelativeToolTip": "Game Management\\IDamageable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:44:22.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MossFlyAI.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\enemy\\MossFlyAI.cs",
+              "RelativeDocumentMoniker": "enemy\\MossFlyAI.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\enemy\\MossFlyAI.cs",
+              "RelativeToolTip": "enemy\\MossFlyAI.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:44:08.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MossCrawlerAI.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\enemy\\MossCrawlerAI.cs",
+              "RelativeDocumentMoniker": "enemy\\MossCrawlerAI.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\enemy\\MossCrawlerAI.cs",
+              "RelativeToolTip": "enemy\\MossCrawlerAI.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:44:01.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EnemyKnockback.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\enemy\\EnemyKnockback.cs",
+              "RelativeDocumentMoniker": "enemy\\EnemyKnockback.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\enemy\\EnemyKnockback.cs",
+              "RelativeToolTip": "enemy\\EnemyKnockback.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:43:53.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Enemy.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\enemy\\Enemy.cs",
+              "RelativeDocumentMoniker": "enemy\\Enemy.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\enemy\\Enemy.cs",
+              "RelativeToolTip": "enemy\\Enemy.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAAAIYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:43:41.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AutoSetPlayerTarget.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\enemy\\AutoSetPlayerTarget.cs",
+              "RelativeDocumentMoniker": "enemy\\AutoSetPlayerTarget.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\enemy\\AutoSetPlayerTarget.cs",
+              "RelativeToolTip": "enemy\\AutoSetPlayerTarget.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:43:37.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ParallaxLayer.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Camera\\ParallaxLayer.cs",
+              "RelativeDocumentMoniker": "Camera\\ParallaxLayer.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Camera\\ParallaxLayer.cs",
+              "RelativeToolTip": "Camera\\ParallaxLayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:43:18.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CameraFollow.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Camera\\CameraFollow.cs",
+              "RelativeDocumentMoniker": "Camera\\CameraFollow.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Camera\\CameraFollow.cs",
+              "RelativeToolTip": "Camera\\CameraFollow.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:43:12.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DialogueUI.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\UI\\DialogueUI.cs",
+              "RelativeDocumentMoniker": "UI\\DialogueUI.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\UI\\DialogueUI.cs",
+              "RelativeToolTip": "UI\\DialogueUI.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T23:55:46.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AbilityPopUpUI.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\UI\\AbilityPopUpUI.cs",
+              "RelativeDocumentMoniker": "UI\\AbilityPopUpUI.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\UI\\AbilityPopUpUI.cs",
+              "RelativeToolTip": "UI\\AbilityPopUpUI.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAAAD4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T23:55:38.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PlayerSpawner.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Game Management\\PlayerSpawner.cs",
+              "RelativeDocumentMoniker": "Game Management\\PlayerSpawner.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Game Management\\PlayerSpawner.cs",
+              "RelativeToolTip": "Game Management\\PlayerSpawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T23:50:25.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Game Management\\GameManager.cs",
+              "RelativeDocumentMoniker": "Game Management\\GameManager.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Game Management\\GameManager.cs",
+              "RelativeToolTip": "Game Management\\GameManager.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAE8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T23:33:06.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Gate.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Gate.cs",
+              "RelativeDocumentMoniker": "Gate.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Gate.cs",
+              "RelativeToolTip": "Gate.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T23:13:34.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SpearProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\SpearProjectile.cs",
+              "RelativeDocumentMoniker": "SpearProjectile.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\SpearProjectile.cs",
+              "RelativeToolTip": "SpearProjectile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T21:23:03.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlayerHealth.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Player\\PlayerHealth.cs",
+              "RelativeDocumentMoniker": "Player\\PlayerHealth.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Player\\PlayerHealth.cs",
+              "RelativeToolTip": "Player\\PlayerHealth.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T21:39:45.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "attack.cs",
+              "DocumentMoniker": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Player\\attack.cs",
+              "RelativeDocumentMoniker": "Player\\attack.cs",
+              "ToolTip": "C:\\Users\\crypt\\My project\\Assets\\Scripts\\Player\\attack.cs",
+              "RelativeToolTip": "Player\\attack.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAAADEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T20:04:10.287Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

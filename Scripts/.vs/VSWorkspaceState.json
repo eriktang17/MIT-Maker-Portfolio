@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Camera",
+    "\\enemy",
+    "\\enemy\\Moss Knight",
+    "\\Game Management",
+    "\\NPCs",
+    "\\Player",
+    "\\RoomTransitions",
+    "\\UI"
+  ],
+  "SelectedNode": "\\Camera\\ParallaxLayer.cs",
+  "PreviewInSolutionExplorer": false
+}
